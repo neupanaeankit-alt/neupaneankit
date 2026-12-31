@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankit Neupane | Graphic Designer &amp; Video Editor</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Ankit<span>.</span></a>
+    <div class="themes">
+      <button type="button" data-theme="blue" style="background:#38bdf8" aria-label="Blue theme"></button>
+      <button type="button" data-theme="purple" style="background:#c084fc" aria-label="Purple theme"></button>
+      <button type="button" data-theme="orange" style="background:#fb923c" aria-label="Orange theme"></button>
+    </div>
+    <button id="menu-btn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Services</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p>Hello, my name is</p>
+      <h1>Ankit Neupane</h1>
+      <h2>I am a <span id="typing"></span></h2>
+      <a href="#projects" class="btn">View my work</a>
+    </section>
+
+    <section id="about" class="reveal">
+      <h3>About Me</h3>
+      <p>I am a graphic designer and video editor. I create eye-catching visuals and edit videos that tell a clear story, from logos and posters to reels and YouTube videos.</p>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h3>Services</h3>
+      <div class="grid">
+        <div class="card"><i class="fa-solid fa-pen-nib"></i><h4>Logo and Branding</h4><p>Logos, colors and brand identity.</p></div>
+        <div class="card"><i class="fa-solid fa-image"></i><h4>Posters and Social Posts</h4><p>Banners, thumbnails and flyers.</p></div>
+        <div class="card"><i class="fa-solid fa-film"></i><h4>Video Editing</h4><p>Cuts, transitions, color and sound.</p></div>
+        <div class="card"><i class="fa-solid fa-wand-magic-sparkles"></i><h4>Motion Graphics</h4><p>Animated titles and intros.</p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h3>My Work</h3>
+      <div class="gallery">
+        <figure class="work">
+          <button type="button" class="zoom" aria-label="Enlarge Football Match Poster"><img src="futsal-poster.jpg" alt="Football Match Poster" loading="lazy"></button>
+          <figcaption><h4>Football Match Poster</h4><p>Event poster design</p></figcaption>
+        </figure>
+        <figure class="work">
+          <button type="button" class="zoom" aria-label="Enlarge Xtreme Energy Drink"><img src="xtreme-poster.jpg" alt="Xtreme Energy Drink" loading="lazy"></button>
+          <figcaption><h4>Xtreme Energy Drink</h4><p>Product advertisement design</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h3>Connect With Me</h3>
+      <p>Find me on social media or send me a message.</p>
+      <div class="socials">
+        <!-- Replace YOUR_USERNAME in the first three links -->
+        <a href="https://www.instagram.com/YOUR_USERNAME" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://wa.me/9779812394552" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:neupanaeankit@gmail.com" aria-label="Gmail"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Ankit Neupane</footer>
+
+  <dialog id="lightbox">
+    <button type="button" id="close-box" aria-label="Close">&times;</button>
+    <img src="futsal-poster.jpg" alt="">
+  </dialog>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
